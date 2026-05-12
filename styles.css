@@ -1,0 +1,83 @@
+h1 {
+    color: white;
+    font-size: 60px;
+    ;
+    text-align: center;
+}
+
+p {
+    color: white;
+    font: size 20px;
+    ;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    font: size 20px;
+    ;
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    height: auto;
+
+}
+
+.link {
+    color: blueviolet;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+body {
+    background-color: black;
+}
+
+p {
+    color: white;
+    font: size 20px;
+    ;
+    text-align: center;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  text-align: center;
+}
+
+ol li {
+    color: white;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    padding: 10px;
+    /* igual em todos os lados */
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+.meu-audio{
+  display: block;
+  margin: 2 auto;
+}
+
+hr {
+    color: white;
+}
